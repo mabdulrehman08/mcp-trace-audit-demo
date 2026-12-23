@@ -1,0 +1,20 @@
+{
+  "name": "mcp-trace-audit-demo",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "mcp-use": "2.14.0",
+    "zod": "4.6.7"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "overrides": {
+    "vite": "8.4.5"
+  }
+}
